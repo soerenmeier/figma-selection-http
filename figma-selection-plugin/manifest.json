@@ -1,0 +1,26 @@
+{
+	"name": "Figma Selection HTTP",
+	"id": "1625599052010761225",
+	"api": "1.0.0",
+	"main": "code.js",
+	"capabilities": ["codegen"],
+	"codegenLanguages": [
+		{
+			"label": "CSS",
+			"value": "css"
+		}
+	],
+	"codegenPreferences": [
+		{
+			"itemType": "unit",
+			"scaledUnit": "rem",
+			"defaultScaleFactor": 16
+		}
+	],
+	"enableProposedApi": false,
+	"documentAccess": "dynamic-page",
+	"editorType": ["dev"],
+	"networkAccess": {
+		"allowedDomains": ["http://localhost:9456"]
+	}
+}
